@@ -97,6 +97,8 @@ cover-img: /assets/images/coriolis.jpg
 
 ### Seminars
 
+  - Hypocoercivity without changing the scalar product, Université de Mulhouse (France, December 2026)
+  - Hypocoercivity without changing the scalar product, seminar of Stochastic Analysis, EPFL (Switzerland, December 2026)
   - Nonequilibrium stochastic dynamics: Error estimates and variance reduction, CSML seminar, University of Lancaster (United-Kingdom, November 2026)
   - A mathematical analysis of autoencoders for (un)supervised dimensionality reduction, MARS seminar, University of Lancaster (United-Kingdom, November 2026)
   - Error estimates and variance reduction for transport coefficients, LAMME seminar, University of Evry (Evry, France, Feburary 2026) <a href="{{ '/assets/Conf/stoltz_Evry_seminaire_2026.pdf' | relative_url }}" >pdf</a>
